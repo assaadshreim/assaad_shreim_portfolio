@@ -19,7 +19,7 @@ export const site = {
   resumeUrl: "/resume.pdf", // drop your CV PDF at public/resume.pdf
   socials: {
     github: "https://github.com/assaadshreim",
-    linkedin: "https://www.linkedin.com/in/assaad-shreim-b516792b7/",
+    linkedin: "https://www.linkedin.com/in/assaad-shreim",
     website: "https://assaadshreim.netlify.app",
   },
 };
